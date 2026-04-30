@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Table</title>
+    <style>
+        table {
+            width: 70%;
+            border-collapse: collapse;
+            margin: 20px auto;
+            font-family: Arial, sans-serif;
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        caption {
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <caption>Student Information</caption>
+        <tr>
+            <th>Sr.No.</th>
+            <th>Name</th>
+            <th>Email Id</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Amit Sharma</td>
+            <td>amit.sharma@example.com</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Priya Singh</td>
+            <td>priya.singh@example.com</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Rahul Verma</td>
+            <td>rahul.verma@example.com</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Neha Gupta</td>
+            <td>neha.gupta@example.com</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>Vikas Patil</td>
+            <td>vikas.patil@example.com</td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>Sneha Kulkarni</td>
+            <td>sneha.kulkarni@example.com</td>
+        </tr>
+        <tr>
+            <td>7</td>
+            <td>Rohan Desai</td>
+            <td>rohan.desai@example.com</td>
+        </tr>
+        <tr>
+            <td>8</td>
+            <td>Anjali Mehta</td>
+            <td>anjali.mehta@example.com</td>
+        </tr>
+        <tr>
+            <td>9</td>
+            <td>Karan Joshi</td>
+            <td>karan.joshi@example.com</td>
+        </tr>
+        <tr>
+            <td>10</td>
+            <td>Pooja Nair</td>
+            <td>pooja.nair@example.com</td>
+        </tr>
+    </table>
+</body>
+</html>
